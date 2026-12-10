@@ -1,0 +1,18 @@
+variable,description,unit,resolution,min,mean,max,missing
+pv_mod1,"PV power, copy 1 with gaps",kW,1 h,0.0,0.6595900024032685,4.906,437
+pv_mod2,"PV power, copy 2 with gaps",kW,1 h,0.0,0.5182858525959094,4.502,496
+pv_mod3,"PV power, copy 3 with gaps",kW,1 h,0.0,0.5872887622742151,4.906,510
+Demand,household electrical load,kW,1 h,0.0,0.5311354035848841,4.113,0
+pv,"PV power, complete reference",kW,1 h,0.0,0.6597596757620733,4.906,0
+Price,electricity price,EUR/kWh,1 h,0.0,0.04607832515127296,0.255,0
+Temperature,air temperature,°C,1 h,-18.3,7.515412718346843,28.9,0
+Pressure,surface pressure,hPa,1 h,971.7,1012.7763671652015,1041.0,0
+Cloud_cover,total cloud cover,%,1 h,0.0,68.7047608174449,100.0,0
+Cloud_cover_low,low cloud cover,%,1 h,0.0,43.82520835711839,100.0,0
+Cloud_cover_mid,mid cloud cover,%,1 h,0.0,31.308026030368765,100.0,0
+Cloud_cover_high,high cloud cover,%,1 h,0.0,38.09498801233018,100.0,0
+Wind_speed_10m,wind speed at 10 m,km/h,1 h,0.4,15.991072040187234,51.1,0
+Shortwave_radiation,global horizontal irradiance,W/m²,1 h,0.0,109.98197115384616,797.0,7095
+direct_radiation,direct irradiance,W/m²,1 h,0.0,67.14636374015299,702.0,0
+diffuse_radiation,diffuse irradiance,W/m²,1 h,0.0,45.22856490466948,343.0,0
+direct_normal_irradiance,direct normal irradiance,W/m²,1 h,0.0,143.46557826235872,896.7,0

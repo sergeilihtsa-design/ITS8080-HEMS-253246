@@ -1,0 +1,10 @@
+feature,definition,source,lead time,status
+lag24,"Demand(t−24), kW","previous day, same hour",≥ 24 h,kept
+lag168,"Demand(t−168), kW","previous week, same hour",≥ 24 h,kept
+mean24_lag24,"mean Demand(t−47…t−24), kW",previous full day,≥ 24 h,kept
+"hour_sin, hour_cos","sin/cos(2π·hour/24), –",calendar,any,kept
+weekend,"0/1, –",calendar,any,kept
+temp_lag24,"T(t−24), °C",observed yesterday,≥ 24 h,kept
+hdh_lag24,"max(0, 15.5 − T(t−24)), K·h",observed yesterday,≥ 24 h,kept
+lag1,"Demand(t−1), kW",previous hour,0 h for h ≥ 2,removed
+Temperature(t),"T(t), °C",measured at target hour,0 h,removed
